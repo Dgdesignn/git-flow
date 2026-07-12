@@ -16,6 +16,12 @@ document.getElementById('reset-btn').addEventListener('click', () => {
     updateDisplay();
 });
 
+// Adicione esta linha após o reset-btn
+document.getElementById('double-btn').addEventListener('click', () => {
+    count *= 2;
+    updateDisplay();
+});
+
 function updateDisplay() {
     display.textContent = count;
 }
